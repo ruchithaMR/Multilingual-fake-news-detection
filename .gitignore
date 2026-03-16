@@ -1,0 +1,55 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+backend/venv310/
+backend/.venv/
+
+# Environment/config secrets
+.env
+*.env
+backend/.env
+frontend/.env
+
+# Build and dependency artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Model artifacts and checkpoints
+backend/model/fake_news_model/
+backend/model/training_runs/
+backend/model/plots/
+
+# Large datasets and generated training outputs
+backend/data/
+backend/training/processed/
+backend/uploads/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Binary documents and archives often too large for source repo
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
